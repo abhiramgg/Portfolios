@@ -1,0 +1,1550 @@
+<!doctype html>
+<!-- Personal portfolio: Sreelakshmi GG -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Sreelakshmi GG: brand marketing, social media strategy, content and B2B campaigns."
+    />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <title>
+      Sreelakshmi GG | Brand Marketing &amp; Social Media Specialist
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com/" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --cream: #f1f4f1;
+        --ink: #161c18;
+        --text-dark: #111a14;
+        --text-mid: #2e4238;
+        --text-light: #eefaf2;
+        --text-light-muted: rgba(238, 250, 242, 0.6);
+        --accent: #3d7a52;
+        --accent-light: #728585;
+        --sand: #d6ded8;
+        --muted-on-light: #3a5244;
+        --muted-on-dark: rgba(238, 250, 242, 0.5);
+      }
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        background: #f1f4f1;
+        color: #161c18;
+        font-family: "Outfit", sans-serif;
+        font-weight: 300;
+        overflow-x: hidden;
+      }
+      /* -- CURSOR -- */
+      body {
+        cursor: auto;
+      }
+      .cursor {
+        display: none;
+        left: -50px;
+        top: -50px;
+        position: fixed;
+        width: 10px;
+        height: 10px;
+        background: #3d7a52;
+        border-radius: 50%;
+        pointer-events: none;
+        z-index: 9999;
+        transform: translate(-50%, -50%);
+        transition:
+          width 0.2s,
+          height 0.2s,
+          background 0.2s;
+      }
+      .cursor.grow {
+        width: 40px;
+        height: 40px;
+        background: rgba(61, 122, 82, 0.15);
+      }
+      @media (hover: hover) and (pointer: fine) {
+        body,
+        body a,
+        body button,
+        body .btn-primary {
+          cursor: none;
+        }
+        .cursor {
+          display: block;
+        }
+      }
+      /* -- NOISE TEXTURE OVERLAY -- */
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+        pointer-events: none;
+        z-index: 1000;
+        opacity: 0.4;
+      }
+      /* -- NAV -- */
+      nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 100;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1.5rem 4rem;
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        background: rgba(241, 244, 241, 0.92);
+        border-bottom: 1px solid rgba(22, 28, 24, 0.12);
+      }
+      .nav-logo {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.4rem;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+        color: #161c18;
+        text-decoration: none;
+      }
+      .nav-links {
+        display: flex;
+        gap: 2.5rem;
+        list-style: none;
+      }
+      .nav-links a {
+        font-family: "DM Mono", monospace;
+        font-size: 0.7rem;
+        font-weight: 400;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #2e4238;
+        text-decoration: none;
+        transition: color 0.3s;
+      }
+      .nav-links a:hover {
+        color: #3d7a52;
+      }
+      /* -- HERO -- */
+      .hero {
+        min-height: 100vh;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        padding: 0;
+        overflow: hidden;
+      }
+      .hero-left {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 10rem 5rem 6rem 6rem;
+        position: relative;
+      }
+      .hero-eyebrow {
+        font-family: "DM Mono", monospace;
+        font-size: 0.68rem;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: #3d7a52;
+        margin-bottom: 1.5rem;
+        opacity: 0;
+        animation: fadeUp 0.8s ease forwards 0.3s;
+      }
+      .hero-name {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(4rem, 7vw, 7rem);
+        font-weight: 300;
+        line-height: 0.95;
+        letter-spacing: -0.02em;
+        color: #161c18;
+        opacity: 0;
+        animation: fadeUp 0.9s ease forwards 0.5s;
+      }
+      .hero-name em {
+        font-style: italic;
+        color: #3d7a52;
+      }
+      .hero-title {
+        margin-top: 2rem;
+        font-size: 1rem;
+        font-weight: 400;
+        color: #2e4238;
+        line-height: 1.7;
+        max-width: 380px;
+        opacity: 0;
+        animation: fadeUp 0.9s ease forwards 0.7s;
+      }
+      .hero-cta-row {
+        margin-top: 3rem;
+        display: flex;
+        gap: 1.2rem;
+        align-items: center;
+        opacity: 0;
+        animation: fadeUp 0.9s ease forwards 0.9s;
+      }
+      .btn-primary {
+        display: inline-block;
+        padding: 0.9rem 2.2rem;
+        background: #3d7a52;
+        color: #eefaf2;
+        font-family: "DM Mono", monospace;
+        font-size: 0.7rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        text-decoration: none;
+        border: none;
+        cursor: pointer;
+        transition:
+          background 0.3s,
+          transform 0.3s;
+      }
+      .btn-primary:hover {
+        background: #161c18;
+        transform: translateY(-2px);
+      }
+      .btn-ghost {
+        display: inline-block;
+        padding: 0.9rem 2.2rem;
+        background: transparent;
+        color: #161c18;
+        font-family: "DM Mono", monospace;
+        font-size: 0.7rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        text-decoration: none;
+        border: 1px solid #d6ded8;
+        transition:
+          border-color 0.3s,
+          color 0.3s;
+      }
+      .btn-ghost:hover {
+        border-color: #161c18;
+      }
+      .hero-right {
+        position: relative;
+        background: #161c18;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .hero-right-inner {
+        position: relative;
+        z-index: 2;
+        text-align: center;
+        padding: 3rem;
+      }
+      .hero-stats {
+        display: flex;
+        flex-direction: column;
+        gap: 3rem;
+      }
+      .stat-item {
+        opacity: 0;
+        animation: fadeUp 1s ease forwards;
+      }
+      .stat-item:nth-child(1) {
+        animation-delay: 1s;
+      }
+      .stat-item:nth-child(2) {
+        animation-delay: 1.2s;
+      }
+      .stat-item:nth-child(3) {
+        animation-delay: 1.4s;
+      }
+      .stat-number {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 5rem;
+        font-weight: 300;
+        color: #eefaf2;
+        line-height: 1;
+        letter-spacing: -0.03em;
+      }
+      .stat-number span {
+        color: #728585;
+        font-style: italic;
+      }
+      .stat-label {
+        font-family: "DM Mono", monospace;
+        font-size: 0.65rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: rgba(232, 237, 233, 0.5);
+        margin-top: 0.4rem;
+      }
+      .hero-bg-text {
+        position: absolute;
+        font-family: "Cormorant Garamond", serif;
+        font-size: 18rem;
+        font-weight: 600;
+        color: rgba(255, 255, 255, 0.02);
+        letter-spacing: -0.05em;
+        line-height: 1;
+        user-select: none;
+        pointer-events: none;
+        white-space: nowrap;
+      }
+      /* -- SECTION COMMON -- */
+      section {
+        position: relative;
+      }
+      .section-tag {
+        font-family: "DM Mono", monospace;
+        font-size: 0.65rem;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: #3d7a52;
+        margin-bottom: 0.8rem;
+        display: flex;
+        align-items: center;
+        gap: 0.8rem;
+      }
+      .section-tag::before {
+        content: "";
+        display: block;
+        width: 30px;
+        height: 1px;
+        background: #3d7a52;
+      }
+      .section-heading {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(2.5rem, 5vw, 4.5rem);
+        font-weight: 300;
+        line-height: 1.05;
+        letter-spacing: -0.02em;
+        color: #111a14;
+      }
+      .section-heading em {
+        font-style: italic;
+        color: #3d7a52;
+      }
+      /* -- ABOUT -- */
+      .about {
+        padding: 8rem 6rem;
+        display: grid;
+        grid-template-columns: 1fr 1.2fr;
+        gap: 8rem;
+        align-items: center;
+        border-top: 1px solid #d6ded8;
+      }
+      .about-body {
+        margin-top: 2rem;
+        font-size: 1.05rem;
+        line-height: 1.9;
+        color: #2e4238;
+      }
+      .about-body p + p {
+        margin-top: 1.2rem;
+      }
+      .about-body strong {
+        color: #161c18;
+        font-weight: 500;
+      }
+      .about-right {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1px;
+        background: #d6ded8;
+        border: 1px solid #d6ded8;
+      }
+      .skill-cell {
+        background: #f1f4f1;
+        padding: 1.6rem 1.4rem;
+        transition: background 0.3s;
+      }
+      .skill-cell:hover {
+        background: #161c18;
+      }
+      .skill-cell:hover .skill-cell-title {
+        color: #eefaf2;
+      }
+      .skill-cell:hover .skill-cell-sub {
+        color: #b6d5c1;
+      }
+      .skill-cell-title {
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: #111a14;
+        transition: color 0.3s;
+      }
+      .skill-cell-sub {
+        font-family: "DM Mono", monospace;
+        font-size: 0.6rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: #3a5244;
+        margin-top: 0.4rem;
+        transition: color 0.3s;
+      }
+      /* -- EXPERIENCE -- */
+      .experience {
+        padding: 8rem 6rem;
+        background: #161c18;
+        color: #eefaf2;
+      }
+      .experience .section-heading {
+        color: #eefaf2;
+      }
+      .exp-grid {
+        margin-top: 5rem;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2px;
+        background: #161c18;
+      }
+      .exp-card {
+        background: #161c18;
+        padding: 3rem;
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        transition: background 0.3s;
+        position: relative;
+        overflow: hidden;
+      }
+      .exp-card::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 3rem;
+        width: 0;
+        height: 2px;
+        background: #3d7a52;
+        transition: width 0.4s ease;
+      }
+      .exp-card:hover::after {
+        width: calc(100% - 6rem);
+      }
+      .exp-card:hover {
+        background: rgba(255, 255, 255, 0.03);
+      }
+      .exp-period {
+        font-family: "DM Mono", monospace;
+        font-size: 0.62rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: #728585;
+        margin-bottom: 1rem;
+      }
+      .exp-role {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.6rem;
+        font-weight: 400;
+        color: #f0faf4;
+        line-height: 1.2;
+        margin-bottom: 0.4rem;
+      }
+      .exp-company {
+        font-size: 0.85rem;
+        font-weight: 400;
+        color: rgba(238, 250, 242, 0.5);
+        margin-bottom: 1.5rem;
+      }
+      .exp-bullets {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 0.6em;
+      }
+      .exp-bullets li {
+        font-size: 0.85rem;
+        line-height: 1.6;
+        color: rgba(232, 237, 234, 0.72);
+        padding-left: 1rem;
+        position: relative;
+      }
+      .exp-bullets li::before {
+        content: "\2192";
+        position: absolute;
+        left: 0;
+        color: #3d7a52;
+        font-size: 0.7rem;
+      }
+      .exp-badge {
+        display: inline-block;
+        margin-top: 1.2rem;
+        padding: 0.3rem 0.8rem;
+        border: 1px solid rgba(61, 122, 82, 0.4);
+        font-family: "DM Mono", monospace;
+        font-size: 0.58rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: #728585;
+      }
+      /* -- CASE STUDIES -- */
+      .cases {
+        padding: 8rem 6rem;
+      }
+      .cases-grid {
+        margin-top: 5rem;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+      }
+      .case-card {
+        border: 1px solid #d6ded8;
+        overflow: hidden;
+        transition:
+          transform 0.4s ease,
+          box-shadow 0.4s ease;
+      }
+      .case-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 30px 60px rgba(26, 23, 20, 0.12);
+      }
+      .case-card-header {
+        padding: 3rem;
+        background: #161c18;
+        position: relative;
+        overflow: hidden;
+        min-height: 200px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+      }
+      .case-card-number {
+        position: absolute;
+        top: -1rem;
+        right: 1.5rem;
+        font-family: "Cormorant Garamond", serif;
+        font-size: 8rem;
+        font-weight: 600;
+        color: rgba(255, 255, 255, 0.04);
+        line-height: 1;
+        letter-spacing: -0.04em;
+      }
+      .case-card-label {
+        font-family: "DM Mono", monospace;
+        font-size: 0.62rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: #728585;
+        margin-bottom: 0.8rem;
+      }
+      .case-card-title {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 2.2rem;
+        font-weight: 300;
+        color: #eefaf2;
+        line-height: 1.1;
+      }
+      .case-card-body {
+        padding: 2.5rem 3rem;
+      }
+      .case-challenge {
+        font-size: 0.88rem;
+        line-height: 1.7;
+        color: #2e4238;
+        margin-bottom: 1.5rem;
+      }
+      .case-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-bottom: 2rem;
+      }
+      .case-tag {
+        padding: 0.3rem 0.8rem;
+        background: #d6ded8;
+        font-family: "DM Mono", monospace;
+        font-size: 0.6rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #2e4238;
+      }
+      .case-impact {
+        border-top: 1px solid #d6ded8;
+        padding-top: 1.5rem;
+      }
+      .case-impact-label {
+        font-family: "DM Mono", monospace;
+        font-size: 0.6rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: #3d7a52;
+        margin-bottom: 0.8rem;
+      }
+      .case-impact-list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+      .case-impact-list li {
+        font-size: 0.85rem;
+        color: #111a14;
+        padding-left: 1rem;
+        position: relative;
+      }
+      .case-impact-list li::before {
+        content: "\2192";
+        position: absolute;
+        left: 0;
+        color: #3d7a52;
+        font-size: 0.7rem;
+      }
+      /* -- SKILLS SECTION -- */
+      .skills-section {
+        padding: 8rem 6rem;
+        background: #d6ded8;
+        overflow: hidden;
+      }
+      .skills-marquee-wrapper {
+        margin-top: 4rem;
+        overflow: hidden;
+      }
+      .skills-marquee {
+        width: max-content;
+        display: flex;
+        gap: 0;
+        animation: marquee 20s linear infinite;
+        white-space: nowrap;
+      }
+      .skills-marquee-inner {
+        display: flex;
+        gap: 0;
+        flex-shrink: 0;
+      }
+      .skills-marquee-item {
+        display: inline-flex;
+        align-items: center;
+        gap: 2rem;
+        padding: 1.6rem 3rem;
+        border-right: 1px solid rgba(22, 28, 24, 0.15);
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.5rem;
+        font-style: italic;
+        color: #111a14;
+      }
+      .skills-marquee-item .dot {
+        width: 6px;
+        height: 6px;
+        background: #3d7a52;
+        border-radius: 50%;
+        flex-shrink: 0;
+      }
+      @keyframes marquee {
+        from {
+          transform: translateX(0);
+        }
+        to {
+          transform: translateX(-50%);
+        }
+      }
+      .skills-grid {
+        margin-top: 4rem;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1px;
+        background: rgba(22, 28, 24, 0.15);
+      }
+      .skill-block {
+        background: #d6ded8;
+        padding: 2.5rem;
+        transition: background 0.3s;
+      }
+      .skill-block:hover {
+        background: #f1f4f1;
+      }
+      .skill-block-icon {
+        font-size: 1.6rem;
+        margin-bottom: 1rem;
+      }
+      .skill-block-name {
+        font-size: 1rem;
+        font-weight: 500;
+        color: #111a14;
+        margin-bottom: 0.5rem;
+      }
+      .skill-block-desc {
+        font-size: 0.82rem;
+        color: #2e4238;
+        line-height: 1.6;
+      }
+      /* -- INDUSTRIES -- */
+      .industries {
+        padding: 6rem 6rem;
+        border-top: 1px solid #d6ded8;
+      }
+      .industry-pills {
+        margin-top: 3rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+      .industry-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.6em;
+        padding: 0.8rem 1.6rem;
+        border: 1px solid #d6ded8;
+        font-size: 0.9rem;
+        color: #111a14;
+        font-weight: 400;
+        transition: all 0.3s;
+      }
+      .industry-pill:hover {
+        background: #161c18;
+        color: #eefaf2;
+        border-color: #161c18;
+      }
+      /* -- CONTACT -- */
+      .contact {
+        padding: 10rem 6rem;
+        background: #161c18;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8rem;
+        align-items: center;
+      }
+      .contact .section-heading {
+        color: #eefaf2;
+      }
+      .contact .section-tag {
+        color: #728585;
+      }
+      .contact .section-tag::before {
+        background: #728585;
+      }
+      .contact-blurb {
+        margin-top: 1.5rem;
+        font-size: 1rem;
+        line-height: 1.8;
+        color: rgba(232, 237, 234, 0.68);
+      }
+      .contact-right {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+      .contact-item {
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+        padding-bottom: 1.5rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      .contact-item-label {
+        font-family: "DM Mono", monospace;
+        font-size: 0.6rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: #728585;
+        opacity: 1;
+      }
+      .contact-item-value {
+        font-size: 1rem;
+        color: #eefaf2;
+        font-weight: 400;
+        text-decoration: none;
+        transition: color 0.3s;
+      }
+      a.contact-item-value:hover {
+        color: #728585;
+      }
+      .contact-linkedin {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.8rem;
+        padding: 1rem 2rem;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        color: #eefaf2;
+        text-decoration: none;
+        font-family: "DM Mono", monospace;
+        font-size: 0.6rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+      /* -- SCROLL REVEAL -- */
+      .reveal {
+        transition:
+          opacity 0.8s ease,
+          transform 0.8s ease,
+          background 0.3s,
+          box-shadow 0.4s ease;
+      }
+      .js .reveal:not(.visible) {
+        opacity: 0;
+        transform: translateY(24px);
+      }
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      /* -- CASES CTA -- */
+      .cases-cta {
+        margin-top: 4rem;
+        border: 1px solid #d6ded8;
+        padding: 3rem;
+      }
+      .cases-cta-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 2rem;
+        flex-wrap: wrap;
+      }
+      .cases-cta-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.8rem;
+        padding: 1rem 2.2rem;
+        background: #161c18;
+        color: #eefaf2;
+        font-family: "DM Mono", monospace;
+        font-size: 0.7rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        text-decoration: none;
+        white-space: nowrap;
+        transition:
+          background 0.3s,
+          transform 0.3s;
+      }
+      .cases-cta-btn:hover {
+        background: #3d7a52;
+        transform: translateY(-2px);
+      }
+      /* -- FOOTER -- */
+      footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+        padding: 2rem 6rem;
+        background: #161c18;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      .footer-copy {
+        font-family: "DM Mono", monospace;
+        font-size: 0.6rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: rgba(238, 250, 242, 0.5);
+      }
+      /* -- RESPONSIVE -- */
+      @media (max-width: 900px) {
+        nav {
+          padding: 1.2rem 2rem;
+        }
+        .nav-links {
+          gap: 1.5rem;
+        }
+        .hero {
+          grid-template-columns: 1fr;
+          min-height: auto;
+        }
+        .hero-left {
+          padding: 8rem 2rem 4rem;
+        }
+        .hero-right {
+          min-height: 300px;
+        }
+        .hero-stats {
+          flex-direction: row;
+          justify-content: center;
+        }
+        .about,
+        .cases,
+        .experience,
+        .skills-section,
+        .industries,
+        .contact {
+          padding: 5rem 2rem;
+        }
+        .about {
+          grid-template-columns: 1fr;
+          gap: 3rem;
+        }
+        .exp-grid,
+        .cases-grid,
+        .contact {
+          grid-template-columns: 1fr;
+          gap: 1.5rem;
+        }
+        .skills-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      /* Small-screen navigation and layout */
+      section[id] {
+        scroll-margin-top: 85px;
+      }
+      .nav-links {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+      }
+      .hero-name {
+        overflow-wrap: anywhere;
+      }
+      @media (max-width: 600px) {
+        nav {
+          padding: 0.9rem 1rem;
+          align-items: flex-start;
+          gap: 0.5rem;
+          flex-direction: column;
+        }
+        .nav-logo {
+          font-size: 1.2rem;
+        }
+        .nav-links {
+          gap: 0.65rem 1rem;
+          justify-content: flex-start;
+        }
+        .nav-links a {
+          font-size: 0.58rem;
+          letter-spacing: 0.08em;
+        }
+        .hero-left {
+          padding: 9rem 1.25rem 3rem;
+        }
+        .hero-name {
+          font-size: clamp(3.3rem, 13vw, 5rem);
+        }
+        .hero-cta-row {
+          flex-wrap: wrap;
+        }
+        .hero-stats {
+          gap: 1rem;
+        }
+        .stat-number {
+          font-size: 2.7rem;
+        }
+        .stat-label {
+          font-size: 0.5rem;
+        }
+        .about,
+        .cases,
+        .experience,
+        .skills-section,
+        .industries,
+        .contact {
+          padding: 4rem 1.25rem;
+        }
+        .about-right,
+        .skills-grid {
+          grid-template-columns: 1fr;
+        }
+        .exp-card,
+        .case-card-body,
+        .case-card-header {
+          padding: 1.6rem;
+        }
+        .cases-cta {
+          padding: 1.5rem;
+        }
+        footer {
+          padding: 1.5rem 1.25rem;
+          gap: 0.7rem;
+          flex-wrap: wrap;
+        }
+        .contact-item-value {
+          overflow-wrap: anywhere;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+          scroll-behavior: auto !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="cursor" id="cursor"></div>
+    <!-- NAV -->
+    <nav>
+      <a href="#" class="nav-logo">Sreelakshmi GG</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-left">
+        <p class="hero-eyebrow">
+          Brand Marketing &amp; Social Media Specialist
+        </p>
+        <h1 class="hero-name">Sreelakshmi<br /><em>G G</em></h1>
+        <p class="hero-title">
+          Building brands through content strategy, storytelling, and social
+          media growth that make them recognisable, trusted, and memorable.
+        </p>
+        <div class="hero-cta-row">
+          <a href="#work" class="btn-primary">View Work</a>
+          <a href="#contact" class="btn-ghost">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-bg-text">SGG</div>
+        <div class="hero-right-inner">
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-number">10<span>M+</span></div>
+              <div class="stat-label">Organic reach in one year</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">15<span>k+</span></div>
+              <div class="stat-label">Followers gained in one year</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">40<span>+</span></div>
+              <div class="stat-label">Team members led</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="about-left reveal">
+        <div class="section-tag">About</div>
+        <h2 class="section-heading">
+          Strategy first.<br /><em>Content second.</em>
+        </h2>
+        <div class="about-body">
+          <p>
+            I'm a brand-focused marketing professional with experience across
+            <strong
+              >content strategy, B2B marketing, and social media growth</strong
+            >. I build cohesive brand narratives that work for the business, not
+            just fill a content calendar.
+          </p>
+          <p>
+            My work sits at the intersection of
+            <strong>strategy, storytelling, and execution</strong>. I've built
+            B2B brand presence across aviation, insurance, travel, and BPO
+            verticals, and worked with global clients including CyberRecycling
+            (Australia), Magicarpet (Kuwait), Desert Elites (Dubai), and Black
+            Monarchy (Florida), and handled 10 digital platforms.
+          </p>
+          <p>
+            Awards: <strong>Top Performer 2022 &amp; 2025</strong>, Best
+            Employee Nominee 2025.
+          </p>
+        </div>
+      </div>
+      <div class="about-right reveal">
+        <div class="skill-cell">
+          <div class="skill-cell-title">Brand Marketing</div>
+          <div class="skill-cell-sub">Positioning &amp; narrative</div>
+        </div>
+        <div class="skill-cell">
+          <div class="skill-cell-title">Content Writing</div>
+          <div class="skill-cell-sub">Copy, scripts, blogs</div>
+        </div>
+        <div class="skill-cell">
+          <div class="skill-cell-title">Social Media</div>
+          <div class="skill-cell-sub">B2B growth strategy</div>
+        </div>
+        <div class="skill-cell">
+          <div class="skill-cell-title">Email Marketing</div>
+          <div class="skill-cell-sub">Lead gen campaigns</div>
+        </div>
+        <div class="skill-cell">
+          <div class="skill-cell-title">Platform Expertise</div>
+          <div class="skill-cell-sub">10 Digital platforms</div>
+        </div>
+        <div class="skill-cell">
+          <div class="skill-cell-title">Event Marketing</div>
+          <div class="skill-cell-sub">International outsourcing events</div>
+        </div>
+        <div class="skill-cell">
+          <div class="skill-cell-title">SEO Writing</div>
+          <div class="skill-cell-sub">Organic visibility</div>
+        </div>
+        <div class="skill-cell">
+          <div class="skill-cell-title">Video Scripting</div>
+          <div class="skill-cell-sub">Brand storytelling</div>
+        </div>
+      </div>
+    </section>
+    <!-- EXPERIENCE -->
+    <section class="experience" id="experience">
+      <div class="section-tag" style="color: #728585">Experience</div>
+      <h2 class="section-heading" style="color: #eefaf2; margin-top: 0.8rem">
+        Where I've <em>built things</em>
+      </h2>
+      <div class="exp-grid">
+        <div class="exp-card reveal">
+          <div class="exp-period">Nov 2022 - Present</div>
+          <div class="exp-role">Social Media <br />Specialist</div>
+          <div class="exp-company">HTIC Global</div>
+          <ul class="exp-bullets">
+            <li>
+              Led end-to-end event marketing across content, email, and social
+              media
+            </li>
+            <li>
+              Drove LinkedIn growth, organic reach, and B2B brand visibility
+              across multiple industries
+            </li>
+            <li>
+              Managed brand positioning, rebranding, and content strategy for
+              group subsidiaries
+            </li>
+            <li>
+              Led cross-functional creative teams and targeted email campaigns
+              to generate B2B leads
+            </li>
+          </ul>
+          <span class="exp-badge">Top Performer 2026</span>
+          <span class="exp-badge">Best Event Coordinator 2025</span>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-period">Apr 2022 - Oct 2022</div>
+          <div class="exp-role">Content Marketing <br />Manager</div>
+          <div class="exp-company">AdPump</div>
+          <ul class="exp-bullets">
+            <li>
+              Developed end-to-end content strategies across 9 digital
+              platforms, driving 10K+ follower growth
+            </li>
+            <li>
+              Managed 10+ content campaigns and client accounts, covering
+              calendars, SEO, social, creative direction, and analytics
+            </li>
+          </ul>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-period">Apr 2021 - Apr 2022</div>
+          <div class="exp-role">
+            Sr. Content Creator <br />&amp; Blog Manager
+          </div>
+          <div class="exp-company">Hemito Digital</div>
+          <ul class="exp-bullets">
+            <li>
+              Led content strategy, SEO-driven blog management, brand
+              storytelling, and multi-channel campaigns for engagement and lead
+              generation
+            </li>
+          </ul>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-period">Mar 2020 - Mar 2021</div>
+          <div class="exp-role">Sub-Editor <br />&amp; News Presenter</div>
+          <div class="exp-company">Jeevan Telecasting Corporation Limited</div>
+          <ul class="exp-bullets">
+            <li>
+              Managed 100+ news stories with accurate editing and timely on-air
+              delivery
+            </li>
+          </ul>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-period">Aug 2019 - Feb 2020</div>
+          <div class="exp-role">Content Management <br />&amp; Journalist</div>
+          <div class="exp-company">Bhavan's College of Communication</div>
+          <ul class="exp-bullets">
+            <li>
+              Managed end-to-end news content, editorial workflows, research,
+              and multimedia storytelling
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <!-- CASE STUDIES -->
+    <section class="cases" id="work">
+      <div class="section-tag reveal">Case Studies</div>
+      <h2 class="section-heading reveal">Selected <em>work</em></h2>
+      <div class="cases-grid">
+        <div class="case-card reveal">
+          <div class="case-card-header">
+            <div class="case-card-number">01</div>
+            <div class="case-card-label">B2B Brand Building • 4 Years</div>
+            <div class="case-card-title">
+              HTIC Global - Building a Brand Across Verticals
+            </div>
+          </div>
+          <div class="case-card-body">
+            <p class="case-challenge">
+              A multi-vertical B2B group needed a clear, consistent brand voice
+              across several subsidiaries and social platforms.
+            </p>
+            <div class="case-tags">
+              <span class="case-tag">Brand Positioning</span>
+              <span class="case-tag">Rebranding</span>
+              <span class="case-tag">Content Strategy</span>
+              <span class="case-tag">Social Growth</span>
+            </div>
+            <div class="case-impact">
+              <div class="case-impact-label">Impact</div>
+              <ul class="case-impact-list">
+                <li>15K+ LinkedIn followers growth in one year</li>
+                <li>
+                  Stronger brand presence and recognition across platforms
+                </li>
+                <li>
+                  Consistent communication aligned to long-term positioning
+                </li>
+                <li>Long-term brand trust built through content discipline</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="case-card reveal">
+          <div class="case-card-header">
+            <div class="case-card-number">02</div>
+            <div class="case-card-label">
+              International Events Marketing • Speed
+            </div>
+            <div class="case-card-title">Visibility Under Pressure</div>
+          </div>
+          <div class="case-card-body">
+            <p class="case-challenge">
+              Event-driven marketing that could perform fast while staying
+              on-brand high-paced timelines, multiple stakeholders, tight
+              deadlines, and the competitive outsourcing space.
+            </p>
+            <div class="case-tags">
+              <span class="case-tag">Event Marketing</span>
+              <span class="case-tag">Email Campaigns</span>
+              <span class="case-tag">Collaterals</span>
+              <span class="case-tag">LinkedIn</span>
+            </div>
+            <div class="case-impact">
+              <div class="case-impact-label">Impact</div>
+              <ul class="case-impact-list">
+                <li>
+                  Industry ads, interviews, and event collaterals executed
+                  end-to-end
+                </li>
+                <li>
+                  Qualified leads from email campaigns targeting GCC and APAC
+                </li>
+                <li>Recognised as Best Event Coordinator 2025</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Full Case Study CTA -->
+      <div class="cases-cta reveal">
+        <div class="cases-cta-inner">
+          <div>
+            <div class="section-tag" style="margin-bottom: 0.6rem">
+              Detailed Case Studies
+            </div>
+            <p
+              style="
+                font-size: 1rem;
+                color: #2e4238;
+                line-height: 1.7;
+                max-width: 500px;
+              "
+            >
+              Want to go deeper? Contact me for more details about the strategy,
+              execution, and results behind my work.
+            </p>
+          </div>
+          <a
+            href="https://docs.google.com/presentation/d/1QbUTkRVbKzjTqktJqbBgrvMWUpsEVZT1q0g4xCuBS_Y/edit?slide=id.h4aec42f0efd521e8_0_313#slide=id.h4aec42f0efd521e8_0_313"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cases-cta-btn"
+            >View full case study &rarr;</a
+          >
+        </div>
+      </div>
+    </section>
+    <!-- SKILLS -->
+    <section class="skills-section" id="skills">
+      <div class="section-tag reveal">Skills &amp; Expertise</div>
+      <h2 class="section-heading reveal">
+        What I bring<br /><em>to the table</em>
+      </h2>
+      <div class="skills-marquee-wrapper">
+        <div class="skills-marquee">
+          <div class="skills-marquee-inner">
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Brand Strategy</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>B2B Content Strategy</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Event Marketing</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Social Media Marketing</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Team Management</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Content Writing</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Copywriting</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Content Editing</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Proofreading</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Email Marketing</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Digital Marketing</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Blogging</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Off-page SEO</span
+            >
+          </div>
+          <div class="skills-marquee-inner" aria-hidden="true">
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Brand Strategy</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>B2B Content Strategy</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Event Marketing</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Social Media Marketing</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Team Management</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Content Writing</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Copywriting</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Content Editing</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Proofreading</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Email Marketing</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Digital Marketing</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Blogging</span
+            >
+            <span class="skills-marquee-item"
+              ><span class="dot"></span>Off-page SEO</span
+            >
+          </div>
+        </div>
+      </div>
+      <div class="skills-grid reveal">
+        <div class="skill-block">
+          <div class="skill-block-icon" aria-hidden="true">✦</div>
+          <div class="skill-block-name">Brand &amp; Content Strategy</div>
+          <div class="skill-block-desc">
+            Building cohesive brand narratives that drive long-term recognition.
+          </div>
+        </div>
+        <div class="skill-block">
+          <div class="skill-block-icon" aria-hidden="true">◎</div>
+          <div class="skill-block-name">Social Media Management</div>
+          <div class="skill-block-desc">
+            Growth strategies across multiple brands, reaching 10M+ organic
+            reach in a year.
+          </div>
+        </div>
+        <div class="skill-block">
+          <div class="skill-block-icon" aria-hidden="true">↗</div>
+          <div class="skill-block-name">LinkedIn Growth</div>
+          <div class="skill-block-desc">
+            15K+ follower growth through data-driven content and consistent
+            engagement.
+          </div>
+        </div>
+        <div class="skill-block">
+          <div class="skill-block-icon" aria-hidden="true">✉</div>
+          <div class="skill-block-name">Email Marketing</div>
+          <div class="skill-block-desc">
+            Data-driven campaigns that generate qualified leads and conversions.
+          </div>
+        </div>
+        <div class="skill-block">
+          <div class="skill-block-icon" aria-hidden="true">◆</div>
+          <div class="skill-block-name">Event &amp; B2B Marketing</div>
+          <div class="skill-block-desc">
+            End-to-end campaigns for international outsourcing events including
+            GITEX.
+          </div>
+        </div>
+        <div class="skill-block">
+          <div class="skill-block-icon" aria-hidden="true">✎</div>
+          <div class="skill-block-name">Copywriting &amp; SEO</div>
+          <div class="skill-block-desc">
+            Top-3 keyword rankings. Blogs, scripts, and web copy written with
+            precision.
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- INDUSTRIES -->
+    <section class="industries">
+      <div class="section-tag reveal">Industries</div>
+      <h2 class="section-heading reveal">
+        Sectors I've <em>worked across</em>
+      </h2>
+      <div class="industry-pills reveal">
+        <span class="industry-pill">Aviation</span>
+        <span class="industry-pill">GITEX &amp; Tech Expos</span>
+        <span class="industry-pill">Logistics</span>
+        <span class="industry-pill">Media</span>
+        <span class="industry-pill">Hospitality</span>
+        <span class="industry-pill">Travel</span>
+        <span class="industry-pill">Insurance</span>
+        <span class="industry-pill">BPO</span>
+        <span class="industry-pill">Car Rental &amp; Mobility</span>
+        <span class="industry-pill">Exhibition &amp; Events</span>
+        <span class="industry-pill">SaaS</span>
+        <span class="industry-pill">Education</span>
+        <span class="industry-pill">EdTech</span>
+        <span class="industry-pill">Technology</span>
+        <span class="industry-pill">E-Commerce</span>
+        <span class="industry-pill">Healthcare</span>
+      </div>
+    </section>
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="reveal">
+        <div class="section-tag">Contact</div>
+        <h2 class="section-heading">Let's build<br /><em>something.</em></h2>
+        <p class="contact-blurb">
+          If you're looking for a brand marketer who leads with strategy and
+          creates content that compounds, I'd love to connect.
+        </p>
+      </div>
+      <div class="contact-right reveal">
+        <div class="contact-item">
+          <span class="contact-item-label">Email</span>
+          <a href="mailto:sreelakshmigg@gmail.com" class="contact-item-value"
+            >sreelakshmigg@gmail.com</a
+          >
+        </div>
+        <div class="contact-item">
+          <span class="contact-item-label">Phone</span>
+          <a href="tel:+917306369046" class="contact-item-value"
+            >+91 73063 69046</a
+          >
+        </div>
+        <div class="contact-item">
+          <span class="contact-item-label">Location</span>
+          <span class="contact-item-value"
+            >Thrissur, Kerala, India (Open to Relocation)</span
+          >
+        </div>
+        <div class="contact-item">
+          <span class="contact-item-label">Languages</span>
+          <span class="contact-item-value">English, Malayalam</span>
+        </div>
+        <a
+          href="https://www.linkedin.com/in/sreelakshmigg"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="contact-linkedin"
+        >
+          View LinkedIn Profile
+          <svg
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path
+              d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+            ></path>
+          </svg>
+        </a>
+      </div>
+    </section>
+    <footer>
+      <span class="footer-copy"
+        >&copy; 2026 Sreelakshmi GG &ndash; Brand Marketing &amp; Social Media
+        Specialist</span
+      >
+      <span class="footer-copy">Built with intent</span>
+    </footer>
+    <script>
+      // Interactive cursor for desktop pointers
+      const cursor = document.getElementById("cursor");
+      if (
+        cursor &&
+        window.matchMedia("(hover: hover) and (pointer: fine)").matches
+      ) {
+        document.addEventListener("mousemove", (event) => {
+          cursor.style.left = event.clientX + "px";
+          cursor.style.top = event.clientY + "px";
+        });
+        document
+          .querySelectorAll(
+            "a, button, .exp-card, .case-card, .skill-cell, .skill-block",
+          )
+          .forEach((element) => {
+            element.addEventListener("mouseenter", () =>
+              cursor.classList.add("grow"),
+            );
+            element.addEventListener("mouseleave", () =>
+              cursor.classList.remove("grow"),
+            );
+          });
+      }
+
+      // Scroll reveal
+      const reveals = document.querySelectorAll(".reveal");
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08 },
+        );
+        reveals.forEach((element) => observer.observe(element));
+      } else {
+        reveals.forEach((element) => element.classList.add("visible"));
+      }
+    </script>
+  </body>
+</html>
